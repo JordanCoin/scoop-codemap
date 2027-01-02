@@ -1,12 +1,12 @@
 {
-    "version": "4.10.1",
+    "version": "4.11.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JordanCoin/codemap/releases/download/v4.10.1/codemap_4.10.1_windows_amd64.zip",
+            "url": "https://github.com/JordanCoin/codemap/releases/download/v4.11.0/codemap_4.11.0_windows_amd64.zip",
             "bin": [
                 "codemap.exe"
             ],
-            "hash": "4719faf42fe8a650f4cf3d08c1dda6d7e21c08f1215251a105c3e75d5383e801"
+            "hash": "30712fb41b7dd5825579bebfd272d03afa8146d94c22b6ea78820986d8d9459b"
         }
     },
     "homepage": "https://github.com/JordanCoin/codemap",
